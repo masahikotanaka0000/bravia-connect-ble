@@ -1,4 +1,6 @@
 {
+  "domain": "bravia_connect_ble",
+  "name": "BRAVIA Connect BLE",
   "bluetooth": [
     {
       "connectable": true,
@@ -14,11 +16,9 @@
     "bluetooth"
   ],
   "documentation": "https://github.com/masahikotanaka0000/bravia-connect-ble",
-  "domain": "bravia_connect_ble",
   "integration_type": "device",
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/masahikotanaka0000/bravia-connect-ble/issues",
-  "name": "BRAVIA Connect BLE",
   "requirements": [],
   "version": "0.3.1"
 }
