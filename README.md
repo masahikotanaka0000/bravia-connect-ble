@@ -41,7 +41,16 @@ network models by Home Assistant's built-in Sony Songpal integration.
 
 ## Installation
 
-### HACS (custom repository)
+### Marketplace / HACS (custom repository)
+
+On Home Assistant 2026.11 and later, HACS is built in as the
+**Marketplace**:
+
+1. Settings → Marketplace → ⋮ → Custom repositories
+2. Add this repository's URL as an **Integration**
+3. Install **BRAVIA Connect BLE**, then restart Home Assistant
+
+On Home Assistant 2026.10 and earlier, use HACS instead:
 
 1. HACS → Integrations → ⋮ → Custom repositories
 2. Add this repository's URL as an **Integration**
@@ -171,7 +180,8 @@ Sony HT-B600（BRAVIA Theatre Bar 6）を、BRAVIA Connect アプリの BLE
   で同一のバーと判定して再接続します。名前なしの発見でエントリが
   作られることはありません。
 
-インストールは HACS のカスタムリポジトリ、または
+インストールは Marketplace（Home Assistant 2026.11 以降）／HACS の
+カスタムリポジトリ、または
 `custom_components/bravia_connect_ble/` を config にコピーして再起動。
 設定は Bluetooth 自動発見、または統合の追加画面から行います。
 

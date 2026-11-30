@@ -8,6 +8,9 @@
       "service_uuid": "0000fd82-0000-1000-8000-00805f9b34fb"
     }
   ],
+  "categories": [
+    "media_entertainment.speakers_audio"
+  ],
   "codeowners": [
     "@masahikotanaka0000"
   ],
@@ -20,5 +23,5 @@
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/masahikotanaka0000/bravia-connect-ble/issues",
   "requirements": [],
-  "version": "0.3.1"
+  "version": "0.3.2"
 }
