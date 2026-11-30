@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Local lab install tooling and build artifacts (not published):
+# install.sh / INSTALL-ja.md point at a private lab server, and the
+# tarball is rebuilt from the tree for local installs.
+install.sh
+INSTALL-ja.md
+bravia_connect_ble.tar.gz
